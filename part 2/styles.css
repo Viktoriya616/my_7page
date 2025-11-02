@@ -1,0 +1,78 @@
+:root {
+  --page-bg: #e8f4ff;
+  --card-bg: #ffffff;
+  --accent: #1e88e5;
+  --accent-dark: #1669b8;
+  --text: #0b2236;
+  --muted: #6b7c8c;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--page-bg);
+  color: var(--text);
+}
+
+.page {
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  text-align: center;
+  color: var(--accent-dark);
+  margin-bottom: 24px;
+}
+
+.card {
+  background: var(--card-bg);
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(10,30,60,0.06);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  color: var(--accent-dark);
+  margin-top: 0;
+}
+
+.style-box {
+  background: linear-gradient(180deg, #f6fbff, #ffffff);
+  border: 1px solid rgba(30,136,229,0.12);
+  padding: 14px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.controls {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background .15s, transform .06s;
+}
+
+.btn:hover { background: var(--accent-dark); }
+.btn:active { transform: translateY(1px); }
+
+.fade-img {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 30%;
+}
